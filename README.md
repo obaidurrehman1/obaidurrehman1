@@ -1,12 +1,13 @@
 # Obaid Ur Rehman
 
-**Senior Software Engineer – Backend & AI** · Lahore, Pakistan
+**Senior Software Engineer – Backend, AI & Full Stack** · Lahore, Pakistan
 
-Senior software engineer with 4 years of experience, specializing in backend and AI: REST APIs, LLM features and event-driven microservices in Python and Node.js. I own features from design to production, including RAG pipelines, third-party integrations, and Kafka and Temporal workflows.
+Senior software engineer with 4 years of experience, specializing in backend and AI: REST APIs, LLM features and event-driven microservices in Python and Node.js. I own features from design to production, including RAG pipelines, third-party integrations, and Kafka and Temporal workflows. I'm strongest on the backend and comfortable building features in React when the work needs it.
 
 ### Tech stack
 
 - **Languages & frameworks:** Python, TypeScript, JavaScript, Node.js, FastAPI, Express, Fastify, React
+- **Frontend:** React, TypeScript, HTML, CSS
 - **AI & LLM:** OpenAI, Vertex AI, LangChain, RAG, embeddings, pgvector
 - **Data & infrastructure:** PostgreSQL, MongoDB, Kafka, Temporal, Docker
 - **Observability:** OpenTelemetry, Grafana, Langfuse
